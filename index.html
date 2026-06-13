@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Together Forever | Our Love Story</title>
+    <meta name="description" content="Every love story is beautiful, but ours is my favorite. Explore our digital memory book.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader-content">
+            <div class="heart-loader"></div>
+            <p>Loading Our Memories...</p>
+        </div>
+    </div>
+
+    <div class="custom-cursor" id="custom-cursor"></div>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Alex & Sam <i class="fa-solid fa-heart heartbeat"></i></a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#story" class="nav-link">Our Story</a>
+                <a href="#gallery" class="nav-link">Memories</a>
+                <a href="#reasons" class="nav-link">Reasons</a>
+                <a href="#counter" class="nav-link">Counter</a>
+                <a href="#music" class="nav-link">Our Song</a>
+                <a href="#contact" class="nav-link">Message</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="fade-up">Together Forever <span class="text-gradient">❤️</span></h1>
+                <p class="hero-subheading fade-up delay-1">"Every Love Story is Beautiful, But Ours is My Favorite"</p>
+                <div class="hero-buttons fade-up delay-2">
+                    <a href="#story" class="btn btn-primary">Explore Our Story</a>
+                </div>
+            </div>
+            <div class="scroll-down-indicator">
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <section id="story" class="section section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">How It All Started</h2>
+                <p class="section-subtitle">Our beautiful journey through time</p>
+                
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-date">October 14, 2023</span>
+                            <h3>The First Meet <i class="fa-solid fa-coffee"></i></h3>
+                            <p>We locked eyes at that quaint little corner coffee shop. One spilled latte and a clumsy apology turned into a three-hour conversation.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-date">December 25, 2023</span>
+                            <h3>We Made it Official <i class="fa-solid fa-heart"></i></h3>
+                            <p>Underneath the dazzling holiday lights, you agreed to hold my hand through this crazy adventure of life. Best Christmas gift ever.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-date">August 08, 2024</span>
+                            <h3>Our First Roadtrip <i class="fa-solid fa-car-side"></i></h3>
+                            <p>800 miles, endless playlists, terrible singing, and getting lost in the mountains. We learned that destination doesn't matter when you're together.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Captured Moments</h2>
+                <p class="section-subtitle">A collection of our favorite smiles</p>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item glass">
+                        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&q=80&w=600" alt="Holding Hands">
+                        <div class="gallery-overlay">
+                            <span>Holding Hands</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass">
+                        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&q=80&w=600" alt="Sunset Date">
+                        <div class="gallery-overlay">
+                            <span>Sunset Dates</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=600" alt="Laughing Together">
+                        <div class="gallery-overlay">
+                            <span>Pure Joy</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass">
+                        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&q=80&w=600" alt="Cozy Winter nights">
+                        <div class="gallery-overlay">
+                            <span>Cozy Winter Nights</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="lightbox" class="lightbox" aria-hidden="true">
+            <span class="lightbox-close">&times;</span>
+            <img class="lightbox-content" id="lightbox-img" alt="Enlarged Memory">
+            <div id="lightbox-caption"></div>
+        </div>
+
+        <section id="reasons" class="section section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Why I Love You</h2>
+                <p class="section-subtitle">Just a few of the millions of reasons</p>
+                
+                <div class="cards-container">
+                    <div class="flip-card">
+                        <div class="flip-card-inner glass">
+                            <div class="flip-card-front">
+                                <i class="fa-solid fa-face-smile icon-pink"></i>
+                                <h3>Your Smile</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>The way your entire face lights up when you smile can cure any bad day I'm having instantly.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner glass">
+                            <div class="flip-card-front">
+                                <i class="fa-solid fa-hand-holding-heart icon-purple"></i>
+                                <h3>Your Kindness</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>You possess a gentle soul that protects, gives, and cares for people unconditionally. It inspires me daily.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner glass">
+                            <div class="flip-card-front">
+                                <i class="fa-solid fa-wand-magic-sparkles icon-rose"></i>
+                                <h3>Your Magic</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>You turn standard, boring days into magical moments filled with laughter and beautiful unpredictability.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="counter" class="section section-padding counter-section reveal">
+            <div class="container">
+                <h2 class="section-title">Time Spent Together</h2>
+                <p class="section-subtitle">Counting every beautiful milestone</p>
+                
+                <div class="counter-grid" data-start-date="2023-10-14">
+                    <div class="counter-card glass">
+                        <span class="counter-num" id="years-val">0</span>
+                        <span class="counter-label">Years</span>
+                    </div>
+                    <div class="counter-card glass">
+                        <span class="counter-num" id="months-val">0</span>
+                        <span class="counter-label">Months</span>
+                    </div>
+                    <div class="counter-card glass">
+                        <span class="counter-num" id="days-val">0</span>
+                        <span class="counter-label">Days</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-padding quotes-section glass reveal">
+            <div class="container">
+                <div class="quotes-slider">
+                    <div class="quote-slide active">
+                        <p class="quote-text">"I swear I couldn't love you more than I do right now, and yet I know I will tomorrow."</p>
+                        <span class="quote-author">— Leo Christopher</span>
+                    </div>
+                    <div class="quote-slide">
+                        <p class="quote-text">"If I know what love is, it is because of you."</p>
+                        <span class="quote-author">— Hermann Hesse</span>
+                    </div>
+                    <div class="quote-slide">
+                        <p class="quote-text">"In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine."</p>
+                        <span class="quote-author">— Maya Angelou</span>
+                    </div>
+                    
+                    <div class="slider-controls">
+                        <button id="prev-quote" aria-label="Previous Quote"><i class="fa-solid fa-arrow-left"></i></button>
+                        <button id="next-quote" aria-label="Next Quote"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="music" class="section section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Our Soundtrack</h2>
+                <p class="section-subtitle">The background track to our love story</p>
+                
+                <div class="music-player-container glass">
+                    <div class="album-art">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=400" alt="Vinyl Music Disk Record">
+                        <div class="center-hole"></div>
+                    </div>
+                    <div class="track-info">
+                        <h3>Perfect Symphony</h3>
+                        <p>Ed Sheeran & Beyoncé</p>
+                    </div>
+                    
+                    <div class="equalizer" id="equalizer">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+
+                    <audio id="romantic-audio" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+
+                    <div class="player-controls">
+                        <button id="play-pause-btn" class="play-btn" aria-label="Play Track">
+                            <i class="fa-solid fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Send a Love Note</h2>
+                <p class="section-subtitle">Drop a message directly into my heart</p>
+                
+                <div class="contact-form-container glass">
+                    <form id="love-form" autocomplete="off">
+                        <div class="input-group">
+                            <input type="text" id="sender-name" required placeholder=" ">
+                            <label for="sender-name">Your Beautiful Name</label>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="love-message" rows="5" required placeholder=" "></textarea>
+                            <label for="love-message">Your Love Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-submit" id="submit-btn">
+                            <span class="btn-text">Send Sealed With a Kiss 💋</span>
+                        </button>
+                    </form>
+                    <div class="success-message" id="success-message">
+                        <i class="fa-solid fa-envelope-circle-check"></i>
+                        <h3>Message Delivered Safely!</h3>
+                        <p>It's warm and safe inside my heart now.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-icons">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+            <p class="footer-text">Made with <i class="fa-solid fa-heart beat-fast"></i> for you, forever and always.</p>
+            <p class="copyright">&copy; 2026 Alex & Sam. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
